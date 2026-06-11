@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "title": "Основи HTML5",
+    "category": "frontend",
+    "description": "Структура документа, семантичні теги, доступність та валідація розмітки.",
+    "level": "Початковий",
+    "rating": 4.6,
+    "price": 0,
+    "featured": true,
+    "image": "../assets/img/profile.svg"
+  },
+  {
+    "id": 2,
+    "title": "CSS та адаптивна верстка",
+    "category": "frontend",
+    "description": "Блокова модель, Flexbox, Grid, media queries та сучасні прийоми оформлення.",
+    "level": "Початковий",
+    "rating": 4.8,
+    "price": 0,
+    "featured": true,
+    "image": "../assets/img/profile.svg"
+  },
+  {
+    "id": 3,
+    "title": "JavaScript для початківців",
+    "category": "frontend",
+    "description": "Змінні, функції, DOM, події та базова інтерактивність сторінок.",
+    "level": "Початковий",
+    "rating": 4.7,
+    "price": 1200,
+    "featured": false,
+    "image": "../assets/img/profile.svg"
+  },
+  {
+    "id": 4,
+    "title": "Асинхронний JavaScript",
+    "category": "frontend",
+    "description": "Promise, async/await, fetch() та робота з JSON-даними у браузері.",
+    "level": "Середній",
+    "rating": 4.9,
+    "price": 1500,
+    "featured": true,
+    "image": "../assets/img/profile.svg"
+  },
+  {
+    "id": 5,
+    "title": "UX/UI дизайн інтерфейсів",
+    "category": "design",
+    "description": "Принципи юзабіліті, сітки, типографіка та основи прототипування.",
+    "level": "Початковий",
+    "rating": 4.5,
+    "price": 1800,
+    "featured": false,
+    "image": "../assets/img/profile.svg"
+  },
+  {
+    "id": 6,
+    "title": "Figma з нуля",
+    "category": "design",
+    "description": "Робота з макетами, компонентами, автолейаутом та передачею в розробку.",
+    "level": "Початковий",
+    "rating": 4.4,
+    "price": 1300,
+    "featured": false,
+    "image": "../assets/img/profile.svg"
+  },
+  {
+    "id": 7,
+    "title": "Git та командна робота",
+    "category": "tools",
+    "description": "Контроль версій, гілки, злиття, pull request та робота з GitHub.",
+    "level": "Початковий",
+    "rating": 4.6,
+    "price": 900,
+    "featured": false,
+    "image": "../assets/img/profile.svg"
+  },
+  {
+    "id": 8,
+    "title": "VS Code для фронтенду",
+    "category": "tools",
+    "description": "Налаштування редактора, розширення, відлагодження та продуктивність.",
+    "level": "Початковий",
+    "rating": 4.3,
+    "price": 0,
+    "featured": false,
+    "image": "../assets/img/profile.svg"
+  },
+  {
+    "id": 9,
+    "title": "React: перший застосунок",
+    "category": "frontend",
+    "description": "Компоненти, props, стан, хуки та побудова інтерактивного UI.",
+    "level": "Середній",
+    "rating": 4.8,
+    "price": 2200,
+    "featured": true,
+    "image": "../assets/img/profile.svg"
+  },
+  {
+    "id": 10,
+    "title": "TypeScript для веброзробників",
+    "category": "frontend",
+    "description": "Типізація, інтерфейси, дженерики та інтеграція з проєктами на JS.",
+    "level": "Просунутий",
+    "rating": 4.7,
+    "price": 2500,
+    "featured": false,
+    "image": "../assets/img/profile.svg"
+  },
+  {
+    "id": 11,
+    "title": "Графіка та ілюстрація",
+    "category": "design",
+    "description": "Робота з векторною графікою, кольором, композицією та іконками.",
+    "level": "Середній",
+    "rating": 4.2,
+    "price": 1600,
+    "featured": false,
+    "image": "../assets/img/profile.svg"
+  },
+  {
+    "id": 12,
+    "title": "Тестування та DevTools",
+    "category": "tools",
+    "description": "Інструменти браузера, відлагодження, мережа та базове тестування.",
+    "level": "Середній",
+    "rating": 4.5,
+    "price": 1100,
+    "featured": false,
+    "image": "../assets/img/profile.svg"
+  }
+]
